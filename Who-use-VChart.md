@@ -1,4 +1,4 @@
-If you use VChart, don't be shy – [edit this page!](https://github.com/VisActor/VChart/wiki/Who-use-%40VChart/_edit)
+If you use VChart, don't be shy – [edit this page!](https://github.com/VisActor/VChart/wiki/Who-use-VChart/_edit)
 
 # Sites
 
