@@ -21,10 +21,12 @@ To ensure that your showcase entry is accepted, please follow these guidelines:
 
 Don't be shy to addd you showcase in the following table:
 
+
 | Codesandbox demo | The name of author | Additional Info |
 | -- | -- | -- |
 |[Arrange Bar Chart](https://codesandbox.io/s/vchart-arrange-bar-time-n52y3c) |xuanhun | [xuanhun](https://twitter.com/xuanhun1) |
 |[Sunburst Chart](https://codesandbox.io/s/vchart-sunburst-chart-3d4y2p) |xuanhun| [xuanhun](https://twitter.com/xuanhun1)|
 |[Horizontal Bar Chart](https://codesandbox.io/s/vchart-horizontal-bar-chart-r6lpdp) |xuanhun| [xuanhun](https://twitter.com/xuanhun1)|
+
 
 
