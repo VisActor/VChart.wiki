@@ -29,7 +29,7 @@ Don't be shy to addd you showcase in the following table:
 |[Horizontal Bar Chart](https://codesandbox.io/s/vchart-horizontal-bar-chart-r6lpdp) |xuanhun| [xuanhun](https://twitter.com/xuanhun1)|
 |[Racing Bar Chart](https://codesandbox.io/s/vchart-car-sales-racing-bar-5dlvfq) |da730| [da730](https://github.com/da730)|
 |[Line Chart](https://codesandbox.io/s/vchart-line-chart-college-entrance-examination-data-c2q799) |da730| [da730](https://github.com/da730)|
-|[Line Chart](https://codesandbox.io/s/vchart-line-chart-college-entrance-examination-data-c2q799) |da730| [da730](https://github.com/da730)|
+|[Bar Chart](https://codesandbox.io/s/vchart-bar-chart-shopping-mall-sales-data-lhqv3c?file=/src/index.ts) |da730| [da730](https://github.com/da730)|
 
 
 
