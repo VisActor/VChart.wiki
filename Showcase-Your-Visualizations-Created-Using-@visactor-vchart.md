@@ -27,9 +27,9 @@ Don't be shy to addd you showcase in the following table:
 |[Arrange Bar Chart](https://codesandbox.io/s/vchart-arrange-bar-time-n52y3c) |xuanhun | [xuanhun](https://twitter.com/xuanhun1) |
 |[Sunburst Chart](https://codesandbox.io/s/vchart-sunburst-chart-3d4y2p) |xuanhun| [xuanhun](https://twitter.com/xuanhun1)|
 |[Horizontal Bar Chart](https://codesandbox.io/s/vchart-horizontal-bar-chart-r6lpdp) |xuanhun| [xuanhun](https://twitter.com/xuanhun1)|
-|[Racing Bar Chart](https://codesandbox.io/s/vchart-car-sales-racing-bar-5dlvfq) |da730| [da730](https://github.com/da730)|
-|[Line Chart](https://codesandbox.io/s/vchart-line-chart-college-entrance-examination-data-c2q799) |da730| [da730](https://github.com/da730)|
-|[Bar Chart](https://codesandbox.io/s/vchart-bar-chart-shopping-mall-sales-data-lhqv3c?file=/src/index.ts) |da730| [da730](https://github.com/da730)|
+|[Racing Bar Chart](https://codesandbox.io/s/vchart-car-sales-racing-bar-5dlvfq) |da730| Created using GPT-VChart|
+|[Line Chart](https://codesandbox.io/s/vchart-line-chart-college-entrance-examination-data-c2q799) |da730| Created using GPT-VChart|
+|[Bar Chart](https://codesandbox.io/s/vchart-bar-chart-shopping-mall-sales-data-lhqv3c?file=/src/index.ts) |da730| Created using GPT-VChart|
 
 
 
