@@ -29,7 +29,8 @@ Don't be shy to addd you showcase in the following table:
 |[Horizontal Bar Chart](https://codesandbox.io/s/vchart-horizontal-bar-chart-r6lpdp) |xuanhun| [xuanhun](https://twitter.com/xuanhun1)|
 |[Visual narrative：Racing Bar Chart](https://codesandbox.io/s/vchart-car-sales-racing-bar-5dlvfq) |da730| Created using GPT-VChart|
 |[Visual narrative：Line Chart](https://codesandbox.io/s/vchart-line-chart-college-entrance-examination-data-c2q799) |da730| Created using GPT-VChart|
-|[Visual narrative：Bar Chart](https://codesandbox.io/s/vchart-bar-chart-shopping-mall-sales-data-lhqv3c?file=/src/index.ts) |da730| Created using GPT-VChart|
+|[Sequence Chart Show as Line](https://codesandbox.io/s/sequence-chart-line-zcvsth)  |skie1997|[skie1997](https://github.com/skie1997)|
+|[Visual narrative：Bar Chart](https://codesandbox.io/s/bullet-chart-w3rzqn) |skie1997|[skie1997](https://github.com/skie1997)|
 
 
 
