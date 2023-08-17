@@ -31,6 +31,6 @@ Don't be shy to addd you showcase in the following table:
 |[Visual narrative：Line Chart](https://codesandbox.io/s/vchart-line-chart-college-entrance-examination-data-c2q799) |da730| Created using GPT-VChart|
 |[Sequence Chart Show as Line](https://codesandbox.io/s/sequence-chart-line-zcvsth)  |skie1997|[skie1997](https://github.com/skie1997)|
 |[Visual narrative：Bar Chart](https://codesandbox.io/s/bullet-chart-w3rzqn) |skie1997|[skie1997](https://github.com/skie1997)|
-
+|[segment progress chart](https://codesandbox.io/s/segment-linear-progress-3v4w5q) |xuanhun|[xuanhun](https://twitter.com/xuanhun1)|
 
 
