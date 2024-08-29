@@ -5,4 +5,4 @@ If you use VChart, don't be shy – [edit this page!](https://github.com/VisActo
 | Logo Image | homepage url and name |
 | -- | -- |
 | <img src="https://avatars.githubusercontent.com/u/126661221?s=200&v=4" width="20" height ="20" alt="just for test" align="center" />  | [just for test](https://yourhomepage.com) |
-
+| <img src="https://runiu.vercel.app/_next/image?url=%2Fruniu.webp&w=96&q=75" width="24" height ="24" alt="just for test" align="center" />  | [Runiu - Canadian Immigration Stats](https://runiu.vercel.app) |
