@@ -5,5 +5,5 @@ If you use VChart, don't be shy – [edit this page!](https://github.com/VisActo
 | Logo Image | homepage url and name |
 | -- | -- |
 | <img src="https://avatars.githubusercontent.com/u/126661221?s=200&v=4" width="20" height ="20" alt="just for test" align="center" />| [VisActor Next.js Template](https://visactor-next-template.vercel.app/)|
-| <img src="https://tracecanada.vercel.app/images/trace-canada.png" width="24" height ="24" alt="just for test" align="center" />  | [TraceCanada - Track Express Entry Score](https://tracecanada.vercel.app) |
+| <img src="https://www.traceca.site/images/trace-canada.png" width="24" height ="24" alt="just for test" align="center" />  | [TraceCanada - Track Express Entry Score](https://tracecanada.vercel.app) |
 | <img src="https://github.com/user-attachments/assets/6b756a55-018b-4a04-b7ee-7aa7c1e0b8b7" height ="24" alt="JoBlog" align="center" />  | [JoBlog - Job Application Management App](https://project-07-beyondscope-frontend.onrender.com/) |
